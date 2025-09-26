@@ -1,0 +1,56 @@
+/* Color de fondo y tipo de letra */
+body {
+    background-color: #f0f8ff; /* azul muy claro */
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* Caja  para la noticia */
+.noticia {
+    background-color: rgb(23, 22, 22);
+    border: 7px solid #77ff4d; /* borde VERDE */
+    border-radius: 30px;
+    padding: 20px;
+    max-width: 600px;
+    margin: auto; /* centra la caja */
+}
+
+/* Título grande y de color azul */
+.titulo {
+    color: #1a39e8;
+    font-size: 30px;
+}
+
+/* Subtítulo un poco más pequeño y ROJO */
+.subtitulo {
+    color: #d81717;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+/* Imagen ajustada al ancho de la caja */
+.imagen {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* Texto normal */
+p {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+    color: #f0f8ff;
+}
+
+/* Botón para el enlace */
+.leer-mas {
+    display: inline-block;
+    padding: 10px 15px;
+    background-color: #df0e0edc;
+    color: rgb(24, 24, 24);
+    text-decoration: none;
+    border-radius: 20px;
+}
+
